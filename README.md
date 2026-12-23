@@ -9,6 +9,10 @@ Mail - junduru019@gmail.com
 ----
 ### Experience
 
+#### [Flowmux](https://github.com/flowmux-ai/flowmux)
+Creator & Maintainer (2027/7 ~)
+  * A agent workflow multiplexer terminal for AI coding agents.
+
 #### [Flutter-Tizen](https://github.com/flutter-tizen)
 Maintainer (2022/3 ~)
 - An extension to the Flutter SDK for building Flutter applications for Tizen devices.
